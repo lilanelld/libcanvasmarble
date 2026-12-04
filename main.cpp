@@ -1,21 +1,6 @@
 #include <string>
 #include <vector>
 
-void is_prime() {
-    int n = 97;
-    bool prime = (n > 1);
-    for (int d = 2; d * d <= n; ++d) {
-        if (n % d == 0) { prime = false; break; }
-    }
-    (void)prime;
-}
-
-void product_range() {
-    int acc = 1;
-    for (int i = 1; i <= 5; ++i) acc *= i;
-    (void)acc;
-}
-
 void square_value() {
     int x = 12;
     int square = x * x;
@@ -30,15 +15,15 @@ void leading_zeros() {
 }
 
 extern "C" int lucid_orbit();
-extern "C" void frost_spruce();
-extern "C" void subtle_willow();
+extern "C" void noble_beacon();
+extern "C" void lucid_thorn();
+extern "C" void mellow_vale();
 
 int main() {
-    is_prime();
-    product_range();
     square_value();
     leading_zeros();
-    frost_spruce();
-    subtle_willow();
+    noble_beacon();
+    lucid_thorn();
+    mellow_vale();
     return lucid_orbit();
 }
